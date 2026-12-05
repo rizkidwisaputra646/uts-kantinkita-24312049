@@ -22,3 +22,9 @@
 | 18 | Sebagai kasir, saya ingin membatalkan pesanan sesuai aturan. | Sedang |
 | 19 | Sebagai pengguna, saya ingin melihat riwayat transaksi. | Sedang |
 | 20 | Sebagai pengguna, saya ingin mendapat pesan saat koneksi terputus. | Tinggi |
+
+
+## Keterangan Prioritas
+
+- **Tinggi:** Fitur penting untuk proses utama KantinKita.
+- **Sedang:** Fitur pendukung yang meningkatkan kemudahan penggunaan.
